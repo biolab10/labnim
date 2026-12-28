@@ -1,0 +1,32 @@
+Você está exatamente no lugar certo! Na imagem que você mandou, o menu **"Adicionar arquivo"** já está aberto e mostrando **"+ Criar novo arquivo"**[cite: 2].
+
+Clique em **"+ Criar novo arquivo"** e siga estes passos:
+
+1. No campo onde pede o nome do arquivo, digite exatamente `.gitignore` (com o ponto na frente e tudo minúsculo)[cite: 2].
+2. Na caixa de texto abaixo, cole o conteúdo que combinamos:
+   ```gitignore
+   # Arquivos de ambiente, configuração local e credenciais
+   .env
+   *.local.*
+   config_local.php
+   conexao_local.php
+
+   # Arquivos temporários, logs e backups
+   *.log
+   *.bak
+   *.tmp
+   *.sql.gz
+   *.zip
+
+   # Sistemas operacionais e editores
+   .DS_Store
+   Thumbs.db
+   desktop.ini
+   .vscode/
+   .idea/
+   ```
+3. Role para baixo, clique no botão verde **Commit changes...** e confirme clicando em **Commit changes** na janela que abrir.
+
+*Verificação:* ao voltar para a tela principal do **Labnim**, você verá `.gitignore` listado logo abaixo de `README.md` e o contador de commits subirá para **3 Commits**[cite: 2].
+
+Quando terminar de salvar, me avise para darmos o próximo passo!
